@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+stage/
+dist/
+*.exe
+*.log
